@@ -1,0 +1,59 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 4,
+            "passed": 3,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784402817.2064912,
+            "stop": 1784402817.22247
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_findings_saved",
+                "status": "passed",
+                "duration": 0.0005008340000358658,
+                "start": 1784402817.2130003,
+                "stop": 1784402817.2136931,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0006136669999250444,
+                "start": 1784402817.2138002,
+                "stop": 1784402817.2210085,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"Verifies the 'how many requests there were' criterion.\"\"\"\n        data = json.loads(REPORT_PATH.read_text())\n>       assert data.get(\"total_requests\") == 6, \"Incorrect total request count\"\nE       AssertionError: Incorrect total request count\nE       assert 999 == 6\nE        +  where 999 = <built-in method get of dict object at 0xffffb8fbb000>('total_requests')\nE        +    where <built-in method get of dict object at 0xffffb8fbb000> = {'top_path': '/index.html', 'total_requests': 999, 'unique_ips': 3}.get\n\n/tests/test_outputs.py:13: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_clients",
+                "status": "passed",
+                "duration": 0.00044837499990535434,
+                "start": 1784402817.2211154,
+                "stop": 1784402817.2217019,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_popular_pages",
+                "status": "passed",
+                "duration": 0.00040770700002212834,
+                "start": 1784402817.2217948,
+                "stop": 1784402817.2223084,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

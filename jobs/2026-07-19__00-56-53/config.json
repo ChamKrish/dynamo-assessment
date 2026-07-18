@@ -1,0 +1,11 @@
+{
+    "job_name": "2026-07-19__00-56-53",
+    "datasets": [
+        {
+            "path": "..",
+            "task_names": [
+                "log-report"
+            ]
+        }
+    ]
+}

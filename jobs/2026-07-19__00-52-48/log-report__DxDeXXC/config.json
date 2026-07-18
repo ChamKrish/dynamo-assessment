@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "../log-report",
+        "source": "Projects"
+    },
+    "trial_name": "log-report__DxDeXXC",
+    "trials_dir": "jobs/2026-07-19__00-52-48",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "3725a835-11c4-4714-8b7b-415277431e81"
+}

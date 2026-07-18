@@ -1,0 +1,15 @@
+{
+    "agents": [
+        {
+            "name": "nop"
+        }
+    ],
+    "datasets": [
+        {
+            "path": "..",
+            "task_names": [
+                "log-report"
+            ]
+        }
+    ]
+}

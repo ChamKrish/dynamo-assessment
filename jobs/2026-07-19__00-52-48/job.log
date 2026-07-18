@@ -1,0 +1,23 @@
+Skipping image OS validation for hb__c0ed26ee204981d7eed43cdf3d9c6971: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "/Users/chamkrish/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/trial/artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+    ...<3 lines>...
+    )
+  File "/Users/chamkrish/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1052, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "/Users/chamkrish/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 1037, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "/Users/chamkrish/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+    ...<2 lines>...
+    )
+  File "/Users/chamkrish/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker.py", line 656, in _run_docker_compose_command
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__dxdexxc__env --project-directory /Users/chamkrish/Documents/Projects/log-report/environment -f /private/var/folders/2b/tc6cbyp95m304g0g4ylyll_h0000gn/T/tmp5mx1utph/log-report__DxDeXXC__env-docker-compose-resources.json -f /Users/chamkrish/.local/share/uv/tools/harbor/lib/python3.13/site-packages/harbor/environments/docker/docker-compose-build.yaml -f /private/var/folders/2b/tc6cbyp95m304g0g4ylyll_h0000gn/T/tmp_vjdts5z/docker-compose-environment.json -f /private/var/folders/2b/tc6cbyp95m304g0g4ylyll_h0000gn/T/tmp_62g0ug_/docker-compose-mounts.json cp main:/app/report.json jobs/2026-07-19__00-52-48/log-report__DxDeXXC/artifacts/app/report.json. Return code: 1. Stdout:  log-report__dxdexxc__env-main-1 Copying log-report__dxdexxc__env-main-1:/app/report.json to jobs/2026-07-19__00-52-48/log-report__DxDeXXC/artifacts/app/report.json
+Error response from daemon: Could not find the file /app/report.json in container 40bd6c66d72342af89be63639652d938ad5d4d558b967b81b9ffcc09a03ebeb8
+. Stderr: None. 
